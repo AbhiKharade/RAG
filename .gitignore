@@ -1,0 +1,30 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local databases & uploaded user documents
+*.db
+*.sqlite
+*.sqlite3
+chroma_data/
+backend/chroma_data/
+backend/uploaded_docs/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
